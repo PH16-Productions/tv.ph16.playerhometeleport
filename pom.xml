@@ -32,10 +32,10 @@
         <url>https://ph16.tv/</url>
     </organization>
     <properties>
-        <java.version>21</java.version>
+        <java.version>25</java.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <versionName>${project.version}</versionName>
-        <paper.version>1.21.6-R0.1-SNAPSHOT</paper.version>
+        <paper.version>26.4.1.build.74-alpha</paper.version>
         <annotations.version>26.1.0</annotations.version>
     </properties>
     <build>
